@@ -1,1 +1,0 @@
-This is the root page for this wiki
