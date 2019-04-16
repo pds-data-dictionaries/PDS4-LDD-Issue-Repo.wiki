@@ -7,5 +7,16 @@ Regression tests should be made up of PDS4 example products that either successf
 ## Directory Layout
 Regression tests files should be maintained in a directory structure as follows:
 ```
-TBD file structure
+test/
+├── fail/
+│   ├── SP-Test1-VALID.log
+│   ├── SP-Test1-VALID.xml
+│   ├── SP-Test2-VALID.log
+│   └── SP-Test2-VALID.xml
+└── valid/
+    ├── SP-Test1-VALID.xml
+    └── SP-Test2-VALID.xml
 ```
+where:
+* `fail` - directory containing PDS4 XML labels that will fail validation against delivered dictionaries. Output from Validate Tool should go into .log files in order to compare output from EN Validate execution.
+* `valid` - directory containing PDS4 XML labels that will complete successful validation against delivered dictionaries.
