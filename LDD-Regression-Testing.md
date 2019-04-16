@@ -7,7 +7,7 @@ Regression tests should be made up of PDS4 example products that either successf
 ## Directory Layout
 Regression tests files should be maintained in a directory structure as follows:
 ```
-test/
+PDS4_SP_1100_1000_test/
 ├── fail/
 │   ├── SP-Test1-VALID.log
 │   ├── SP-Test1-VALID.xml
@@ -18,5 +18,9 @@ test/
     └── SP-Test2-VALID.xml
 ```
 where:
+* `PDS4_SP_1100_1000_test` - this top level directory should be named using the format `PDS4_<namespace_id>_<IM_version>_<LDD_version>_test`
 * `fail` - directory containing PDS4 XML labels that will fail validation against delivered dictionaries. Output from Validate Tool should go into .log files in order to compare output from EN Validate execution.
 * `valid` - directory containing PDS4 XML labels that will complete successful validation against delivered dictionaries.
+
+# Delivery to EN
+The LDD Steward should deliver a ZIP of the top level directory following the format `PDS4_<namespace_id>_<IM_version>_<LDD_version>_test.zip` to the [PDS EN](mailto:pds_operator@jpl.nasa.gov).
