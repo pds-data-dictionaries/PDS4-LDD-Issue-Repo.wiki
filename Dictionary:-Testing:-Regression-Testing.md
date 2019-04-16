@@ -2,8 +2,8 @@
 Local Data Dictionary (LDD) stewards are expected to provide example labels that can be used for regression testing LDDs delivered for release. The number and complexity of examples developed are dependent upon the dictionary steward and what is determined to be a high-priority or is thought to be something that are critical to the dictionary. The following page describes some examples of regression tests as well as where/how these files should be provided to PDS Engineering Node to complete that testing.
 
 * [Regression Test Data](#regression-test-data)
- * [Generating Regression Test Labels](#generating-regression-test-labels)
- * [Test Data Directory Layout](#test-data-directory-layout)
+  * [Generating Regression Test Labels](#generating-regression-test-labels)
+  * [Test Data Directory Layout](#test-data-directory-layout)
 * [Delivery to EN](#delivery-to-en)
 
 # LDD Regression Testing Process
