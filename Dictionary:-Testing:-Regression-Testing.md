@@ -10,7 +10,7 @@ Local Data Dictionary (LDD) stewards are expected to provide example labels that
 1. LDD Steward [generates regression test labels](#generating-regression-test-labels)
 2. LDD Steward places files into [expected directory layout](#directory-layout)
 3. LDD Steward generates ZIP of test directory
-4. LDD Steward [delivers ZIP to EN](#delivery-to-en)
+4. LDD Steward [delivers ZIP to EN](#deliver-to-en)
 
 # Regression Test Data
 Regression tests should be made up of PDS4 example products that either successfully or unsuccessfully validate using the [PDS Validate Tool](https://pds.nasa.gov/tools/about/validate/).
