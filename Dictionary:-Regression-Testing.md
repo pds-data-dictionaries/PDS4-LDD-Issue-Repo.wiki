@@ -23,10 +23,10 @@ Regression tests files should be maintained in a directory structure as follows:
 ```
 PDS4_SP_1100_1000_test/
 ├── fail/
-│   ├── SP-Test1-VALID.log
-│   ├── SP-Test1-VALID.xml
-│   ├── SP-Test2-VALID.log
-│   └── SP-Test2-VALID.xml
+│   ├── SP-Test1-FAIL.log
+│   ├── SP-Test1-FAIL.xml
+│   ├── SP-Test2-FAIL.log
+│   └── SP-Test2-FAIL.xml
 └── valid/
     ├── SP-Test1-VALID.xml
     └── SP-Test2-VALID.xml
